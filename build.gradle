@@ -43,7 +43,7 @@ application {
 }
 
 dependencies {
-	implementation 'org.apache.groovy:groovy-all:6.0.0'
+	implementation 'org.apache.groovy:groovy-all:6.0.1'
 	implementation 'org.apache.groovy:groovy-contracts:6.0.0'
 
 	implementation 'org.tinylog:tinylog-api:2.8.1'
